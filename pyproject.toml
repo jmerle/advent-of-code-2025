@@ -1,0 +1,35 @@
+[project]
+name = "aoc2025"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.3.1",
+    "networkx>=3.6.1",
+    "ortools>=9.14.6206",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "shapely>=2.1.2",
+    "watchfiles>=1.1.1",
+]
+
+[project.scripts]
+aoc2025 = "aoc2025.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.0",
+    "ruff>=0.14.8",
+    "types-networkx>=3.6.1.20251210",
+    "types-requests>=2.32.4.20250913",
+    "types-shapely>=2.1.0.20250917",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+extend-select = ["I"]
